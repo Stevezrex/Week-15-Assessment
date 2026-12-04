@@ -1,0 +1,16 @@
+{
+  "name": "w15-lead-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Week 15 lead desk shift simulation",
+  "scripts": {
+    "test": "node test/run.mjs"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "@netlify/blobs": "11.1.12"
+  }
+}
